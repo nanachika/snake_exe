@@ -122,8 +122,11 @@ class SquareGame:
             # 3. Отрисовка
             self.screen.fill(BLACK)
             
-            # Рисуем инструкции
-            instructions = [f"Счет: {self.score}"]
+            # Отображаем счет в правом верхнем углу
+            score_text = self.font.render(f"Счет: {self.score}", True, YELLOW)
+            score_rect = score_text.get_rect()
+            score_rect.topright = (WINDOW_WIDTH - 10, 10)
+            self.screen.blit(score_text, score_rect)
             
             # Рисуем анимацию "съедения", если она активна
             if self.eating_animation > 0:
