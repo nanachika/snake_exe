@@ -274,5 +274,4 @@ class SquareGame:
             
             # Ограничиваем частоту кадров для стабильности
             clock.tick(60) 
-        
         pygame.quit()
